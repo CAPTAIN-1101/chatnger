@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242708704251",
+    "project_id": "chatnger-61fd9",
+    "storage_bucket": "chatnger-61fd9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242708704251:android:07b0e2fbb8037b0390f95e",
+        "android_client_info": {
+          "package_name": "com.example.chatnger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE39f91Us3rjO7lmvAvCjCadT1YxA_FUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
